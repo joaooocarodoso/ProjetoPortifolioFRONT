@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-image: url(img/download\ \(4\).jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    color: aliceblue;
+    font-weight: bolder;
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+    margin: 30px auto;
+    width: 350px;
+    height: 450px;
+    background-color: aqua;
+    border: none;
+    border-radius: 32px;
+}
+
+.form-nome, .form-sobre, .form-habi, .form-tec, .form-turma, .form-btn{
+    padding: 10px;
+    margin: 8px 0 8px 0 ;
+}
+
+.form-btn{
+    display: flex;
+    margin: auto;
+}
+
+
+
+label,
+input {
+  display: table-cell;
+  margin-bottom: 10px;
+}
+
+label {
+  padding-right: 10px;
+}
+
+input{
+    width: fit-content;
+}
