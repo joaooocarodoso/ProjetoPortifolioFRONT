@@ -53,7 +53,9 @@ h1 {
     border-radius: 8px;
 }
 
-
+button{
+    transition: 2s;
+}
 
 label,
 input {
@@ -74,4 +76,9 @@ input, select, option {
     backdrop-filter: blur(10px);
     border: none;
     border-radius: 8px;
+}
+
+button:hover{
+    transform: scale(2, 0.5);
+    transition: 0.7s;
 }
