@@ -14,6 +14,35 @@ body {
     font-style: normal;
 }
 
+nav {
+    display: flex;
+    background-color: #333333c0;
+    color: white;
+    padding: 32px;
+}
+
+
+.lista-menu{
+    list-style: none;
+    padding: 0px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-around;
+    width: 80%;
+    align-items: center;
+}
+
+nav ul li a {
+    color: white;
+    font-size: large;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
 h1 {
     display: flex;
     justify-content: center;
@@ -27,7 +56,7 @@ h1 {
     justify-content: center;
     margin: 30px auto;
     width: 350px;
-    height: 32%;
+    height: fit-content;
     color: aliceblue;
     box-shadow: 0px 0px 20px #919191;
     background-color: rgba(0, 0, 0, 0.2);
@@ -50,11 +79,14 @@ h1 {
     display: flex;
     margin: auto;
     border: none;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    padding: 8px;
     border-radius: 8px;
 }
 
 button{
-    transition: 2s;
+    transition: 0.5s;
 }
 
 label,
@@ -78,7 +110,7 @@ input, select, option {
     border-radius: 8px;
 }
 
-button:hover{
-    transform: scale(2, 0.5);
-    transition: 0.7s;
+
+button:hover {
+    transform: translateY(-5px);
 }

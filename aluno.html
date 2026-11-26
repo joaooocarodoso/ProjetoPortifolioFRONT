@@ -9,6 +9,17 @@
 </head>
 
 <body>
+
+    <header>
+        <nav>
+            <ul class="lista-menu">
+                <li><a href="aluno.html">Aluno cadastro</a></li>
+                <li><a href="cadTurma.html">Turma cadastro</a></li>
+                <li><a href="home.html">Portifolio</a></li>
+                <li><a href="index.html">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
     <main>
 
         <h1>Cadastro de Aluno</h1>
@@ -22,12 +33,16 @@
                     <input type="text" name="turma" required>
                 </div>
                 <div class="form-sobre">
-                    <label for="text">Sobre:</label>
+                    <label for="sobrenome">Sobrenome:</label>
                     <input type="text" name="sobre" required>
                 </div>
                 <div class="form-tec">
-                    <label for="text">Tecnologias Conhe:</label>
+                    <label for="tecnologia">Tecnologias Conhecidas:</label>
                     <input type="text" name="tecnoloia" required>
+                </div>
+                <div class="form-ferra">
+                    <label for="ferramentas">Ferramentas Conhecidas</label>
+                    <input type="text" name="ferramentas">
                 </div>
                 <div class="form-habi">
                     <label for="text">Habilidades:</label>
@@ -36,7 +51,7 @@
                 <div class="form-turma">
                     <label for="turma">Turma:</label>
                     <select name="turma">
-                        <option value="">--Selecione a turma.--</option>
+                        <option value="">--Selecione a turma--</option>
                         <option value="turma">1DTM</option>
                     </select>
                 </div>

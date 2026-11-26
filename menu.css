@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-image: url(img/download\ \(4\).jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+nav {
+    display: flex;
+    background-color: #333333c0;
+    color: white;
+    padding: 32px;
+}
+
+
+
+.lista-menu{
+    list-style: none;
+    padding: 0px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-around;
+    width: 80%;
+    align-items: center;
+}
+
+nav ul li a {
+    color: white;
+    font-size: large;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
