@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background-image: url(img/download\ \(4\).jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+nav {
+    display: flex;
+    background-color: #333333c0;
+    color: white;
+    padding: 32px;
+}
+
+
+.lista-menu{
+    list-style: none;
+    padding: 0px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-around;
+    width: 80%;
+    align-items: center;
+}
+
+nav ul li a {
+    color: white;
+    font-size: large;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+h1 {
+    display: flex;
+    justify-content: center;
+    color: aliceblue;
+    font-weight: bolder;
+    margin-top: 80px;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    margin: 30px auto;
+    width: 350px;
+    height: fit-content;
+    color: aliceblue;
+    box-shadow: 0px 0px 20px #919191;
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 50px;
+    border: none;
+    border-radius: 32px;
+}
+
+.form-titulo,
+.form-link,
+.form-btn,
+.form-desc {
+    margin: 16px 0 8px 0;
+}
+
+#arquivo{
+    background-color: transparent;
+
+}
+
+.form-btn {
+    display: flex;
+    margin: auto;
+    border: none;
+    margin-top: 24px;
+    margin-bottom: 24px;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+button{
+    
+    transition: 0.5s;
+}
+
+label,
+input {
+    display: table-cell;
+    margin-bottom: 10px;
+}
+
+label {
+    padding: 10px;
+}
+
+input, select, option {
+    width: 200px;
+    padding: 8px;
+    color: aliceblue;
+    box-shadow: 0px 0px 20px #919191;
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    border: none;
+    border-radius: 8px;
+}
+
+
+button:hover {
+    transform: translateY(-5px);
+}
+
+
+table {
+    font-family: sans-serif;
+    font-size: small;
+    letter-spacing: 1px;
+    width: fit-content;
+    margin: auto;
+    margin-top: 90px;
+    background-color: rgba(104, 104, 104, 0.8);
+    border-radius: 5px;
+}
+
+table a{
+    color: #919191;
+}
+
+caption {
+    caption-side: bottom;
+    padding: 10px;
+    font-weight: bold;
+    color: #f4f4f4;
+}
+
+
+thead,
+tfoot {
+    background-color: #a7a7a7;
+}
+
+th,
+td {
+    padding: 8px 10px;
+    text-align: center
+}
+
+tfoot th {
+    text-align: right;
+}
+
+tfoot td {
+    font-weight: bold;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos cadastro</title>
+    <link rel="stylesheet" href="projetoCad.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="lista-menu">
+                <li><a href="aluno.html">Aluno cadastro</a></li>
+                <li><a href="cadTurma.html">Turma cadastro</a></li>
+                <li><a href="projetoCad.html">Projeto cadastro</a></li>
+                <li><a href="home.html">Portifolio</a></li>
+                <li><a href="index.html">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <h1>Cadastro de Projetos</h1>
+
+        <section class="form">
+
+
+            <form>
+                <div class="form-titulo">
+                    <label for="name">Titulo:</label>
+                    <input type="text" name="Titulo" required>
+                </div>
+                <div class="form-desc">
+                    <label for="sobrenome">Descrição:</label>
+                    <input type="text" name="sobre" required>
+                </div>
+                <div class="form-tec">
+                    <label for="tecnologia">Tecnologias Utilizadas:</label>
+                    <input type="text" name="tecnoloia" required>
+                </div>
+                <div class="form-link">
+                    <label for="link">Link de acesso</label>
+                    <input type="text" name="link de acesso" required>
+                </div>
+                <div class="form-turma">
+                    <label for="aluno">Aluno:</label>
+                    <select name="aluno">
+                        <option value="">--Selecione o aluno--</option>
+                        <option value="aluno">João</option>
+                    </select>
+                </div>
+                <div class="form-img">
+                    <label for="img/video">Imagem ou vídeo:</label>
+                    <input type="file" id="arquivo" name="img ou video" required>
+                </div>
+                <button class="form-btn">
+                    Cadastro
+                </button>
+            </form>
+        </section>
+
+            <table>
+        <caption>
+            Tabela da lista de agendamentos
+        </caption>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Titulo</th>
+                <th>Descrição</th>
+                <th>Tecnologias Utilizadas</th>
+                <th>Links de acesso</th>
+                <th>Images ou videos</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>1</th>
+                <td>ClipBoard</td>
+                <td>........</td>
+                <td>HTML e CSS</td>
+                <td><a href="gov.com.br">gov.com.br</a></td>
+                <td>........</td>
+                <td>✏️🗑️</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+
+</html>

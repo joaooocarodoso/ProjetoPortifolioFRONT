@@ -15,56 +15,79 @@
             <ul class="lista-menu">
                 <li><a href="aluno.html">Aluno cadastro</a></li>
                 <li><a href="cadTurma.html">Turma cadastro</a></li>
+                <li><a href="projetoCad.html">Projeto cadastro</a></li>
                 <li><a href="home.html">Portifolio</a></li>
                 <li><a href="index.html">Sair</a></li>
             </ul>
         </nav>
     </header>
-    <main>
 
-        <h1>Cadastro de Aluno</h1>
+    <h1>Cadastro de Aluno</h1>
 
-        <section class="form">
+    <section class="form">
 
 
-            <form>
-                <div class="form-nome">
-                    <label for="name">Nome:</label>
-                    <input type="text" name="turma" required>
-                </div>
-                <div class="form-sobre">
-                    <label for="sobrenome">Sobrenome:</label>
-                    <input type="text" name="sobre" required>
-                </div>
-                <div class="form-tec">
-                    <label for="tecnologia">Tecnologias Conhecidas:</label>
-                    <input type="text" name="tecnoloia" required>
-                </div>
-                <div class="form-ferra">
-                    <label for="ferramentas">Ferramentas Conhecidas</label>
-                    <input type="text" name="ferramentas">
-                </div>
-                <div class="form-habi">
-                    <label for="text">Habilidades:</label>
-                    <input type="text" name="habilidade" required>
-                </div>
-                <div class="form-turma">
-                    <label for="turma">Turma:</label>
-                    <select name="turma">
-                        <option value="">--Selecione a turma--</option>
-                        <option value="turma">1DTM</option>
-                    </select>
-                </div>
+        <form>
+            <div class="form-nome">
+                <label for="name">Nome:</label>
+                <input type="text" name="turma" required>
+            </div>
+            <div class="form-sobre">
+                <label for="sobrenome">Sobrenome:</label>
+                <input type="text" name="sobre" required>
+            </div>
+            <div class="form-tec">
+                <label for="tecnologia">Tecnologias Conhecidas:</label>
+                <input type="text" name="tecnoloia" required>
+            </div>
+            <div class="form-ferra">
+                <label for="ferramentas">Ferramentas Conhecidas</label>
+                <input type="text" name="ferramentas">
+            </div>
+            <div class="form-habi">
+                <label for="text">Habilidades:</label>
+                <input type="text" name="habilidade" required>
+            </div>
+            <div class="form-turma">
+                <label for="turma">Turma:</label>
+                <select name="turma">
+                    <option value="">--Selecione a turma--</option>
+                    <option value="turma">1DTM</option>
+                </select>
+            </div>
 
-                <button class="form-btn">
-                    Cadastro
-                </button>
-            </form>
-        </section>
-<a href="cadTurma.html"></a>
-<a href="index.html"></a>
-
-    </main>
+            <button class="form-btn">
+                Cadastro
+            </button>
+        </form>
+    </section>
+    <table>
+        <caption>
+            Tabela da lista de agendamentos
+        </caption>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Sobrenome</th>
+                <th>Tecnologias Conhecidas</th>
+                <th>Ferramentas Conhecidas</th>
+                <th>Habilidades</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>1</th>
+                <td>João</td>
+                <td>Cardoso</td>
+                <td>HTML e CSS</td>
+                <td>VS Code, Figma e Visual Studio</td>
+                <td>Romantico</td>
+                <td>✏️🗑️</td>
+            </tr>
+        </tbody>
+    </table>
 </body>
 
 </html>
