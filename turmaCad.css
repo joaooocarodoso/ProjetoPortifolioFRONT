@@ -5,10 +5,11 @@
 
 body {
     height: 100vh;
-    background-image: url(img/download\ \(4\).jpg);
+    background-image: url(img/menu.gif);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    background-attachment: fixed;
     font-family: "Lato", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -58,7 +59,6 @@ h1 {
     width: 350px;
     height: fit-content;
     color: aliceblue;
-    box-shadow: 0px 0px 20px #919191;
     background-color: rgba(0, 0, 0, 0.2);
     backdrop-filter: blur(10px);
     border-radius: 50px;
@@ -68,8 +68,7 @@ h1 {
 
 .form-nome,
 .form-ano,
-.form-btn,
-.form-aluno {
+.form-btn{
     padding: 10px;
     margin: 8px 0 8px 0;
     
@@ -103,7 +102,6 @@ input, select, option {
     width: 155px;
     padding: 8px;
     color: aliceblue;
-    box-shadow: 0px 0px 20px #919191;
     background-color: rgba(0, 0, 0, 0.2);
     backdrop-filter: blur(10px);
     border: none;
@@ -123,8 +121,12 @@ table {
     width: fit-content;
     margin: auto;
     margin-top: 90px;
-    background-color: rgba(104, 104, 104, 0.8);
+    background-color: rgba(136, 250, 107, 0.8);
     border-radius: 5px;
+}
+
+table a{
+    color: #0c0c0c;
 }
 
 caption {
@@ -137,7 +139,7 @@ caption {
 
 thead,
 tfoot {
-    background-color: #a7a7a7;
+    background-color: #96ff59;
 }
 
 th,

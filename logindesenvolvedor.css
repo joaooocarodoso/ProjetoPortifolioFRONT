@@ -5,10 +5,11 @@
 
 body {
     height: 100vh;
-    background-image: url(img/index.jpg);
+    background-image: url(img/oufffffffff.gif);
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-attachment: fixed;
     font-family: "Lato", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -29,7 +30,6 @@ h1 {
     width: 350px;
     height: 32vh;
     color: aliceblue;
-    box-shadow: 0px 0px 20px #919191;
     background-color: rgba(0, 0, 0, 0.2);
     backdrop-filter: blur(10px);
     border-radius: 50px;
@@ -50,7 +50,6 @@ h1 {
     margin: auto;
     border: none;
     border-radius: 8px;
-    box-shadow: 0px 0px 20px #919191;
 }
 
 .form-btn a{
@@ -77,7 +76,6 @@ option {
     width: 230px;
     padding: 8px;
     color: aliceblue;
-    box-shadow: 0px 0px 20px #919191;
     background-color: rgba(0, 0, 0, 0.2);
     backdrop-filter: blur(10px);
     border: none;
@@ -85,7 +83,7 @@ option {
 }
 
 a{
-    color: #808080;
+    color: #f550d9;
 
 }
 
